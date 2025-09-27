@@ -1,3 +1,23 @@
 # 데이터 & 처리 (Data & Processing)
 
+- ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72993
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
+- [mui / mui-x](https://github.com/mui/mui-x) — MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!  ⭐ 5463
+- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries.  ⭐ 5073
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn  ⭐ 4650
+- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch  ⭐ 3262
+- [PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) — Environments for LLM Reinforcement Learning  ⭐ 3204
+- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python"  ⭐ 2810
+- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics.  ⭐ 2193
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
+- [lotus-data / lotus](https://github.com/lotus-data/lotus) — Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code  ⭐ 1305
 - [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — Examples of matplotlib codes and plots  ⭐ 1201
+- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
+- [zce / velite](https://github.com/zce/velite) — Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema.  ⭐ 652
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules.  ⭐ 500
+- [posit-dev / orbital](https://github.com/posit-dev/orbital) — Turn SciKitLearn pipelines into SQL  ⭐ 101
+- [MagedSaeed / generate-sequences](https://github.com/MagedSaeed/generate-sequences) — A python package made to generate sequences (greedy and beam-search) from Pytorch (not necessarily HF transformers) models.  ⭐ 18

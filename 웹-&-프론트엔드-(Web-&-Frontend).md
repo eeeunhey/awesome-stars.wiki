@@ -1,22 +1,23 @@
 # 웹 & 프론트엔드 (Web & Frontend)
 
-- [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141147
+- 🐾 [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — 깃허브 활동으로 키우는 펫 위젯. 프로필/README에 붙여 동기부여!  · `widget` `fun`  ⭐ 1510
+- ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
 - [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134725
-- [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.  ⭐ 96677
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95489
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72992
+- [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨  ⭐ 113460
+- 🎨 [mui / material-ui](https://github.com/mui/material-ui) — React용 Material Design UI 컴포넌트. 생산성/접근성/테마화에 강점.  · `react` `ui`  ⭐ 96677
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95491
+- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability  ⭐ 93041
 - [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework  ⭐ 69620
-- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents  ⭐ 39794
 - [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
-- [sst / opencode](https://github.com/sst/opencode) — AI coding agent, built for the terminal.  ⭐ 25078
-- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁  ⭐ 24052
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
+- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁  ⭐ 24051
 - [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.  ⭐ 19053
 - [rrweb-io / rrweb](https://github.com/rrweb-io/rrweb) — record and replay the web  ⭐ 18600
 - [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — A curated list of awesome things related to shadcn/ui.  ⭐ 17582
 - [material-components / material-components-web](https://github.com/material-components/material-components-web) — Modular and customizable Material Design UI components for the web  ⭐ 17105
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16143
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
-- [vercel / vercel](https://github.com/vercel/vercel) — Develop. Preview. Ship.  ⭐ 14128
 - [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.  ⭐ 12788
 - [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor  ⭐ 10924
 - [react95-io / React95](https://github.com/react95-io/React95) — 🌈🕹  Windows 95 style UI component library for React  ⭐ 7043
@@ -24,29 +25,19 @@
 - [mui / mui-x](https://github.com/mui/mui-x) — MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!  ⭐ 5463
 - [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺  ⭐ 4657
 - [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — Apple's Liquid Glass effect for React  ⭐ 3670
-- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python"  ⭐ 2810
 - [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — :electric_plug: Renderless Containers  ⭐ 2682
 - [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — A high performance, easy to use, rock solid camera library for React Native apps.  ⭐ 2614
-- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — The AI-ready formatter that helps you write and generate code faster.  ⭐ 1997
 - [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — Cursor Animation Library for React & Next.js  ⭐ 1895
 - [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine  ⭐ 1368
-- [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information  ⭐ 930
-- [chocoford / ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) — Excalidraw app for mac. Powered by pure SwiftUI.  ⭐ 813
-- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.  ⭐ 725
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book  ⭐ 652
+- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
+- [daangn / seed-design](https://github.com/daangn/seed-design) — The Seed Design System  ⭐ 767
+- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.  ⭐ 726
 - [zce / velite](https://github.com/zce/velite) — Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema.  ⭐ 652
 - [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — 🦀 Zero-runtime CSS-in-JS powered by Rust. Write styled-components syntax, get build-time CSS extraction and full RSC compatibility  ⭐ 504
 - [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules.  ⭐ 500
 - [Assortment / darkmodejs](https://github.com/Assortment/darkmodejs) — Utility package for managing Dark Mode on the web  ⭐ 454
 - [kourge / ts-brand](https://github.com/kourge/ts-brand) — Reusable type branding in TypeScript  ⭐ 405
-- [vercel / resumable-stream](https://github.com/vercel/resumable-stream) — Stream resumption for web streams  ⭐ 403
-- [shuding / legid](https://github.com/shuding/legid) — A library for generating safe, legit and random URL-compat IDs.  ⭐ 379
-- [wisedog / typescript-coding-guide](https://github.com/wisedog/typescript-coding-guide) — TypeScript 코딩 가이드입니다.  ⭐ 250
 - [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — 📋 The library's composable lens operations make it simple to work with deeply nested structures while maintaining type safety, leading to more maintainable and reusable form components.  ⭐ 131
 - [sanity-io / image-url](https://github.com/sanity-io/image-url) — Tools to generate image urls from Sanity content  ⭐ 84
 - [ddoemonn / react-beautiful-color](https://github.com/ddoemonn/react-beautiful-color) — React color picker you can actually customize  ⭐ 53
-- [toss / es-toolkit-codemod](https://github.com/toss/es-toolkit-codemod) — A codemod to transform lodash imports to es-toolkit/compat imports  ⭐ 33
-- [cityzen95 / LLM_from_scratch](https://github.com/cityzen95/LLM_from_scratch) — Building LLMs from scratch following the book from S. Raschka  ⭐ 32
-- [rasbt / build-your-own-x](https://github.com/rasbt/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.  ⭐ 27
-- [MagedSaeed / generate-sequences](https://github.com/MagedSaeed/generate-sequences) — A python package made to generate sequences (greedy and beam-search) from Pytorch (not necessarily HF transformers) models.  ⭐ 18
 - [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — 객체의 역할 책임 협력, 의존성 관리, 도메인은 무엇인가, 제어의 역전 컨테이너 구현, 모노레포, inversify, react, lerna, typescript, express, react-native  ⭐ 12

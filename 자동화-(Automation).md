@@ -1,8 +1,38 @@
 # 자동화 (Automation)
 
+- ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
+- ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72993
 - [nektos / act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀  ⭐ 65982
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
 - [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — A curated list of awesome actions to use on GitHub  ⭐ 26812
-- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23021
-- [actions / starter-workflows](https://github.com/actions/starter-workflows) — Accelerating new GitHub Actions workflows  ⭐ 10708
+- [sst / opencode](https://github.com/sst/opencode) — AI coding agent, built for the terminal.  ⭐ 25082
+- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23023
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22767
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
+- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.  ⭐ 12788
+- [actions / runner-images](https://github.com/actions/runner-images) — GitHub Actions 호스트 러너 이미지 정의.  · `actions` `runner`  ⭐ 11911
+- [actions / runner-images](https://github.com/actions/runner-images) — GitHub Actions 호스트 러너 이미지 정의.  · `actions` `runner`  ⭐ 11911
+- [actions / starter-workflows](https://github.com/actions/starter-workflows) — GitHub Actions 스타터 워크플로 모음.  · `actions` `ci`  ⭐ 10708
+- [actions / starter-workflows](https://github.com/actions/starter-workflows) — GitHub Actions 스타터 워크플로 모음.  · `actions` `ci`  ⭐ 10708
 - [evilmartians / lefthook](https://github.com/evilmartians/lefthook) — Fast and powerful Git hooks manager for any type of projects.  ⭐ 6653
-- [suekou / mcp-notion-server](https://github.com/suekou/mcp-notion-server) —   ⭐ 822
+- [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python  ⭐ 6348
+- [Platane / snk](https://github.com/Platane/snk) — 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif  ⭐ 5261
+- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries.  ⭐ 5073
+- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺  ⭐ 4657
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn  ⭐ 4650
+- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python"  ⭐ 2810
+- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics.  ⭐ 2193
+- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — The AI-ready formatter that helps you write and generate code faster.  ⭐ 1998
+- [microsoft / KBLaM](https://github.com/microsoft/KBLaM) — Official Implementation of "KBLaM: Knowledge Base augmented Language Model"  ⭐ 1406
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
+- [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine  ⭐ 1368
+- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
+- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book  ⭐ 652
+- [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — 🦀 Zero-runtime CSS-in-JS powered by Rust. Write styled-components syntax, get build-time CSS extraction and full RSC compatibility  ⭐ 504
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules.  ⭐ 500
+- [vercel / resumable-stream](https://github.com/vercel/resumable-stream) — Stream resumption for web streams  ⭐ 403
+- [posit-dev / orbital](https://github.com/posit-dev/orbital) — Turn SciKitLearn pipelines into SQL  ⭐ 101
+- [toss / es-toolkit-codemod](https://github.com/toss/es-toolkit-codemod) — A codemod to transform lodash imports to es-toolkit/compat imports  ⭐ 33
