@@ -1,0 +1,25 @@
+# 인공지능 / 머신러닝 (AI / ML)
+
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
+- [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development  ⭐ 27730
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22753
+- [eyaltoledano / claude-task-master](https://github.com/eyaltoledano/claude-task-master) — An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.  ⭐ 22351
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
+- [actions / runner-images](https://github.com/actions/runner-images) — GitHub Actions runner images  ⭐ 11911
+- [boson-ai / higgs-audio](https://github.com/boson-ai/higgs-audio) — Text-audio foundation model from Boson AI  ⭐ 7368
+- [Platane / snk](https://github.com/Platane/snk) — 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif  ⭐ 5261
+- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries.  ⭐ 5073
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn  ⭐ 4650
+- [google-deepmind / gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind  ⭐ 3729
+- [leehosung / awesome-devteam](https://github.com/leehosung/awesome-devteam) — 좋은 개발팀을 만드는데 도움이 되는 자료  ⭐ 3414
+- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch  ⭐ 3262
+- [PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) — Environments for LLM Reinforcement Learning  ⭐ 3204
+- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — A general fine-tuning kit geared toward diffusion models.  ⭐ 2549
+- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics.  ⭐ 2193
+- [microsoft / KBLaM](https://github.com/microsoft/KBLaM) — Official Implementation of "KBLaM: Knowledge Base augmented Language Model"  ⭐ 1406
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
+- [lotus-data / lotus](https://github.com/lotus-data/lotus) — Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code  ⭐ 1305
+- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
+- [rasbt / RAGs](https://github.com/rasbt/RAGs) — RAGs: Simple implementations of Retrieval Augmented Generation (RAG) Systems  ⭐ 131
+- [posit-dev / orbital](https://github.com/posit-dev/orbital) — Turn SciKitLearn pipelines into SQL  ⭐ 101
+- [d-kleine / NER_decoder](https://github.com/d-kleine/NER_decoder) — Named Entity Recognition with an decoder-only (autoregressive) LLM using HuggingFace  ⭐ 44
