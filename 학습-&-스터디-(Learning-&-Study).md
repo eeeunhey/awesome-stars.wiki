@@ -1,23 +1,5 @@
 # 학습 & 스터디 (Learning & Study)
 
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--llms-from-scratch.md)  ⭐ 72995
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eriklindernoren--ml-from-scratch.md)  ⭐ 28617
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/tinymce--tinymce.md)  ⭐ 15873
-- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/lightning-ai--litgpt.md)  ⭐ 12788
-- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--mlxtend.md)  ⭐ 5073
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machine-learning-book.md)  ⭐ 4650
 - [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--pattern_classification.md)  ⭐ 4193
-- [pytorch / executorch](https://github.com/pytorch/executorch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/pytorch--executorch.md)  ⭐ 3262
-- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deep-learning-book.md)  ⭐ 2810
-- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bghira--simpletuner.md)  ⭐ 2550
-- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hesamsheikh--ml-retreat.md)  ⭐ 2193
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--reasoning-from-scratch.md)  ⭐ 1382
-- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--matplotlib-gallery.md)  ⭐ 1201
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machinelearning-qandai-book.md)  ⭐ 652
 - [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--stat453-deep-learning-ss20.md)  ⭐ 574
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/schoero--eslint-plugin-better-tailwindcss.md)  ⭐ 500
-- [posit-dev / orbital](https://github.com/posit-dev/orbital) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/posit-dev--orbital.md)  ⭐ 101
 - [toss / apps-in-toss-examples](https://github.com/toss/apps-in-toss-examples) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/toss--apps-in-toss-examples.md)  ⭐ 83
-- [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/myeongjae-kim--nodejs-tutorial.md)  ⭐ 12

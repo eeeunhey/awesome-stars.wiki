@@ -1,21 +1,3 @@
 # 리소스 / 자료 모음 (Resources)
 
 - [abhisheknaiidu / awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/abhisheknaiidu--awesome-github-profile-readme.md)  ⭐ 27885
-- [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/sdras--awesome-actions.md)  ⭐ 26812
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/e2b-dev--awesome-ai-agents.md)  ⭐ 22770
-- [eyaltoledano / claude-task-master](https://github.com/eyaltoledano/claude-task-master) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eyaltoledano--claude-task-master.md)  ⭐ 22352
-- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/birobirobiro--awesome-shadcn-ui.md)  ⭐ 17582
-- [rasbt / deeplearning-models](https://github.com/rasbt/deeplearning-models) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deeplearning-models.md)  ⭐ 17241
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machine-learning-book.md)  ⭐ 4650
-- [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--pattern_classification.md)  ⭐ 4193
-- [leehosung / awesome-devteam](https://github.com/leehosung/awesome-devteam) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/leehosung--awesome-devteam.md)  ⭐ 3414
-- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deep-learning-book.md)  ⭐ 2810
-- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hesamsheikh--ml-retreat.md)  ⭐ 2193
-- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--matplotlib-gallery.md)  ⭐ 1201
-- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hibuz--dev-conf-replay.md)  ⭐ 1118
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machinelearning-qandai-book.md)  ⭐ 652
-- [wisedog / typescript-coding-guide](https://github.com/wisedog/typescript-coding-guide) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/wisedog--typescript-coding-guide.md)  ⭐ 250
-- [toss / apps-in-toss-examples](https://github.com/toss/apps-in-toss-examples) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/toss--apps-in-toss-examples.md)  ⭐ 83
-- [cityzen95 / LLM_from_scratch](https://github.com/cityzen95/LLM_from_scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/cityzen95--llm_from_scratch.md)  ⭐ 32

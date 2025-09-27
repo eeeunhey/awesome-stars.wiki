@@ -1,23 +1,3 @@
 # 데이터 & 처리 (Data & Processing)
 
-- ⚙️ **노/로코드 자동화** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · `automation` `workflow`  · [note](notes/n8n-io--n8n.md)  ⭐ 141155
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--llms-from-scratch.md)  ⭐ 72995
-- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/fastapi--full-stack-fastapi-template.md)  ⭐ 38003
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eriklindernoren--ml-from-scratch.md)  ⭐ 28617
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
-- [mui / mui-x](https://github.com/mui/mui-x) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--mui-x.md)  ⭐ 5463
-- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--mlxtend.md)  ⭐ 5073
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machine-learning-book.md)  ⭐ 4650
-- [pytorch / executorch](https://github.com/pytorch/executorch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/pytorch--executorch.md)  ⭐ 3262
-- [PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/primeintellect-ai--verifiers.md)  ⭐ 3204
-- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deep-learning-book.md)  ⭐ 2810
-- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hesamsheikh--ml-retreat.md)  ⭐ 2193
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--reasoning-from-scratch.md)  ⭐ 1382
-- [lotus-data / lotus](https://github.com/lotus-data/lotus) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/lotus-data--lotus.md)  ⭐ 1305
 - [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--matplotlib-gallery.md)  ⭐ 1201
-- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hibuz--dev-conf-replay.md)  ⭐ 1118
-- [zce / velite](https://github.com/zce/velite) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/zce--velite.md)  ⭐ 652
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/schoero--eslint-plugin-better-tailwindcss.md)  ⭐ 500
-- [posit-dev / orbital](https://github.com/posit-dev/orbital) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/posit-dev--orbital.md)  ⭐ 101
-- [MagedSaeed / generate-sequences](https://github.com/MagedSaeed/generate-sequences) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/magedsaeed--generate-sequences.md)  ⭐ 18

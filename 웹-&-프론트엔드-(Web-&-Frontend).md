@@ -1,23 +1,22 @@
 # 웹 & 프론트엔드 (Web & Frontend)
 
-- 🐾 **프로필 펫 위젯** · [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · `widget` `fun`  · [note](notes/git-goods--gitanimals.md)  ⭐ 1510
-- ⚙️ **노/로코드 자동화** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · `automation` `workflow`  · [note](notes/n8n-io--n8n.md)  ⭐ 141155
+- [n8n-io / n8n](https://github.com/n8n-io/n8n) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/n8n-io--n8n.md)  ⭐ 141158
 - [vercel / next.js](https://github.com/vercel/next.js) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--next.js.md)  ⭐ 134726
-- [nodejs / node](https://github.com/nodejs/node) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/nodejs--node.md)  ⭐ 113460
 - [mui / material-ui](https://github.com/mui/material-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--material-ui.md)  ⭐ 96677
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/shadcn-ui--ui.md)  ⭐ 95491
-- [neovim / neovim](https://github.com/neovim/neovim) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/neovim--neovim.md)  ⭐ 93041
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/shadcn-ui--ui.md)  ⭐ 95492
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--llms-from-scratch.md)  ⭐ 72995
 - [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hakimel--reveal.js.md)  ⭐ 69620
+- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/microsoft--ai-agents-for-beginners.md)  ⭐ 39801
 - [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/fastapi--full-stack-fastapi-template.md)  ⭐ 38003
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eriklindernoren--ml-from-scratch.md)  ⭐ 28617
+- [sst / opencode](https://github.com/sst/opencode) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/sst--opencode.md)  ⭐ 25084
 - [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/copilotkit--copilotkit.md)  ⭐ 24052
 - [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/magicuidesign--magicui.md)  ⭐ 19053
 - [rrweb-io / rrweb](https://github.com/rrweb-io/rrweb) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rrweb-io--rrweb.md)  ⭐ 18600
-- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/birobirobiro--awesome-shadcn-ui.md)  ⭐ 17582
+- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/birobirobiro--awesome-shadcn-ui.md)  ⭐ 17583
 - [material-components / material-components-web](https://github.com/material-components/material-components-web) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/material-components--material-components-web.md)  ⭐ 17105
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
 - [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/tinymce--tinymce.md)  ⭐ 15873
+- [vercel / vercel](https://github.com/vercel/vercel) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--vercel.md)  ⭐ 14128
 - [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/lightning-ai--litgpt.md)  ⭐ 12788
 - [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/glips--figma-context-mcp.md)  ⭐ 10924
 - [react95-io / React95](https://github.com/react95-io/React95) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/react95-io--react95.md)  ⭐ 7043
@@ -25,20 +24,29 @@
 - [mui / mui-x](https://github.com/mui/mui-x) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--mui-x.md)  ⭐ 5463
 - [orval-labs / orval](https://github.com/orval-labs/orval) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/orval-labs--orval.md)  ⭐ 4657
 - [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rdev--liquid-glass-react.md)  ⭐ 3670
+- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deep-learning-book.md)  ⭐ 2810
 - [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/renatorib--react-powerplug.md)  ⭐ 2682
 - [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/teslamotors--react-native-camera-kit.md)  ⭐ 2614
+- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/haydenbleasel--ultracite.md)  ⭐ 1998
 - [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/ui-layouts--cursify.md)  ⭐ 1895
 - [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/fastplotlib--fastplotlib.md)  ⭐ 1368
-- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hibuz--dev-conf-replay.md)  ⭐ 1118
-- [daangn / seed-design](https://github.com/daangn/seed-design) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/daangn--seed-design.md)  ⭐ 767
+- [rasbt / watermark](https://github.com/rasbt/watermark) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--watermark.md)  ⭐ 930
+- [chocoford / ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/chocoford--excalidrawz.md)  ⭐ 813
 - [vercel / ai-elements](https://github.com/vercel/ai-elements) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--ai-elements.md)  ⭐ 726
+- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machinelearning-qandai-book.md)  ⭐ 652
 - [zce / velite](https://github.com/zce/velite) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/zce--velite.md)  ⭐ 652
 - [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/digitecgalaxus--next-yak.md)  ⭐ 504
 - [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/schoero--eslint-plugin-better-tailwindcss.md)  ⭐ 500
 - [Assortment / darkmodejs](https://github.com/Assortment/darkmodejs) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/assortment--darkmodejs.md)  ⭐ 454
 - [kourge / ts-brand](https://github.com/kourge/ts-brand) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/kourge--ts-brand.md)  ⭐ 405
+- [vercel / resumable-stream](https://github.com/vercel/resumable-stream) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--resumable-stream.md)  ⭐ 404
+- [shuding / legid](https://github.com/shuding/legid) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/shuding--legid.md)  ⭐ 379
+- [wisedog / typescript-coding-guide](https://github.com/wisedog/typescript-coding-guide) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/wisedog--typescript-coding-guide.md)  ⭐ 250
 - [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/react-hook-form--lenses.md)  ⭐ 131
 - [sanity-io / image-url](https://github.com/sanity-io/image-url) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/sanity-io--image-url.md)  ⭐ 84
 - [ddoemonn / react-beautiful-color](https://github.com/ddoemonn/react-beautiful-color) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/ddoemonn--react-beautiful-color.md)  ⭐ 53
+- [toss / es-toolkit-codemod](https://github.com/toss/es-toolkit-codemod) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/toss--es-toolkit-codemod.md)  ⭐ 33
+- [cityzen95 / LLM_from_scratch](https://github.com/cityzen95/LLM_from_scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/cityzen95--llm_from_scratch.md)  ⭐ 32
 - [rasbt / build-your-own-x](https://github.com/rasbt/build-your-own-x) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--build-your-own-x.md)  ⭐ 27
+- [MagedSaeed / generate-sequences](https://github.com/MagedSaeed/generate-sequences) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/magedsaeed--generate-sequences.md)  ⭐ 18
 - [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/myeongjae-kim--nodejs-tutorial.md)  ⭐ 12
