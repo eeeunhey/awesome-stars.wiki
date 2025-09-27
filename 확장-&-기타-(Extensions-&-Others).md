@@ -1,6 +1,7 @@
 # 확장 & 기타 (Extensions & Others)
 
 - 🐾 [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — 깃허브 활동으로 키우는 펫 위젯. 프로필/README에 붙여 동기부여!  ·   ⭐ 1510
+> 
 - ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
 - [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development  ⭐ 27751
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
