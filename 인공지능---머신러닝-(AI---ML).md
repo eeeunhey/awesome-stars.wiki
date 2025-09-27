@@ -1,8 +1,8 @@
 # 인공지능 / 머신러닝 (AI / ML)
 
 - [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
-- [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development  ⭐ 27737
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22753
+- [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development  ⭐ 27740
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22757
 - [eyaltoledano / claude-task-master](https://github.com/eyaltoledano/claude-task-master) — An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.  ⭐ 22351
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
 - [actions / runner-images](https://github.com/actions/runner-images) — GitHub Actions runner images  ⭐ 11911

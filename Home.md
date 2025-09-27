@@ -1,6 +1,6 @@
 # ⭐ Starred Repos (자동 생성)
 
-> 마지막 업데이트: 2025-09-27T15:21:50.774Z
+> 마지막 업데이트: 2025-09-27T15:27:32.344Z
 
 - [[확장 & 기타 (Extensions & Others)|확장-&-기타-(Extensions-&-Others)]] (2)
 - [[자동화 (Automation)|자동화-(Automation)]] (6)
