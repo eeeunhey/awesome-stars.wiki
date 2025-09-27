@@ -1,19 +1,20 @@
 # 자동화 (Automation)
 
-- [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141157
-
-- [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134726
-- [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.  ⭐ 96678
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72996
+- **n8n — 내가 쓰는 자동화 허브**
+  [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모: 반복 작업을 시각적 플로우 + 코드로 빠르게 자동화. · [노트](./notes/n8n.md)  ⭐ 141161
+- [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134725
+- **Material UI 빠른 컴포넌트 킷**
+  [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · [노트](./notes/material-ui.md)  ⭐ 96678
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72997
 - [nektos / act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀  ⭐ 65982
-- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents  ⭐ 39806
+- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents  ⭐ 39808
 - [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
 - [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
-- [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — A curated list of awesome actions to use on GitHub  ⭐ 26812
-- [sst / opencode](https://github.com/sst/opencode) — AI coding agent, built for the terminal.  ⭐ 25085
+- [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — A curated list of awesome actions to use on GitHub  ⭐ 26813
+- [sst / opencode](https://github.com/sst/opencode) — AI coding agent, built for the terminal.  ⭐ 25087
 - [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁  ⭐ 24053
-- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23024
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22776
+- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23025
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22781
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
 - [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
@@ -37,7 +38,7 @@
 - [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — The AI-ready formatter that helps you write and generate code faster.  ⭐ 1998
 - [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — Cursor Animation Library for React & Next.js  ⭐ 1895
 - [microsoft / KBLaM](https://github.com/microsoft/KBLaM) — Official Implementation of "KBLaM: Knowledge Base augmented Language Model"  ⭐ 1406
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1383
 - [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine  ⭐ 1368
 - [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
 - [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.  ⭐ 726

@@ -1,22 +1,24 @@
 # 백엔드 & 런타임 (Backend & Runtime)
 
-- [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141157
+- **n8n — 내가 쓰는 자동화 허브**
+  [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모: 반복 작업을 시각적 플로우 + 코드로 빠르게 자동화. · [노트](./notes/n8n.md)  ⭐ 141161
 - [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨  ⭐ 113460
-- [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.  ⭐ 96678
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95492
-- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability  ⭐ 93040
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72996
+- **Material UI 빠른 컴포넌트 킷**
+  [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · [노트](./notes/material-ui.md)  ⭐ 96678
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95493
+- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability  ⭐ 93041
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72997
 - [nektos / act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀  ⭐ 65982
 - [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
 - [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
-- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23024
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22776
+- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  ⭐ 23025
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22781
 - [microsoft / typescript-go](https://github.com/microsoft/typescript-go) — Staging repo for development of native port of TypeScript  ⭐ 22261
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
 - [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
 - [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.  ⭐ 12788
-- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor  ⭐ 10924
+- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor  ⭐ 10925
 - [evilmartians / lefthook](https://github.com/evilmartians/lefthook) — Fast and powerful Git hooks manager for any type of projects.  ⭐ 6653
 - [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python  ⭐ 6348
 - [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries.  ⭐ 5073
@@ -29,7 +31,7 @@
 - [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics.  ⭐ 2193
 - [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — The AI-ready formatter that helps you write and generate code faster.  ⭐ 1998
 - [microsoft / KBLaM](https://github.com/microsoft/KBLaM) — Official Implementation of "KBLaM: Knowledge Base augmented Language Model"  ⭐ 1406
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1383
 - [lotus-data / lotus](https://github.com/lotus-data/lotus) — Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code  ⭐ 1305
 - [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information  ⭐ 930
 - [suekou / mcp-notion-server](https://github.com/suekou/mcp-notion-server) — No description provided.  ⭐ 822

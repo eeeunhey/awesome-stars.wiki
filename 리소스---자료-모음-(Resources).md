@@ -1,8 +1,8 @@
 # 리소스 / 자료 모음 (Resources)
 
 - [abhisheknaiidu / awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) — 😎 A curated list of awesome GitHub Profile which updates in real time  ⭐ 27885
-- [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — A curated list of awesome actions to use on GitHub  ⭐ 26812
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22776
+- [sdras / awesome-actions](https://github.com/sdras/awesome-actions) — A curated list of awesome actions to use on GitHub  ⭐ 26813
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents  ⭐ 22781
 - [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — A curated list of awesome things related to shadcn/ui.  ⭐ 17583
 - [rasbt / deeplearning-models](https://github.com/rasbt/deeplearning-models) — A collection of various deep learning architectures, models, and tips  ⭐ 17241
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165

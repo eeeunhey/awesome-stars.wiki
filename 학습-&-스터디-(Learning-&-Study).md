@@ -1,6 +1,6 @@
 # 학습 & 스터디 (Learning & Study)
 
-- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework  ⭐ 69620
+- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework  ⭐ 69621
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
 - [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
