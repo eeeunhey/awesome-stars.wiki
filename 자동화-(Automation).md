@@ -1,6 +1,7 @@
 # 자동화 (Automation)
 
 - [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141157
+  > **메모:** 반복 작업을 시각적 플로우 + 코드로 빠르게 자동화.
 - [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134726
 - [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.  ⭐ 96678
 - [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72996
