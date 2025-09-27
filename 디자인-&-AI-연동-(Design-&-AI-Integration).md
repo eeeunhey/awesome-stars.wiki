@@ -1,7 +1,7 @@
 # 디자인 & AI 연동 (Design & AI Integration)
 
 - **n8n — 내가 쓰는 자동화 허브**<br />
-  [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모: 반복 작업을 시각적 플로우 + 코드로 빠르게 자동화. · [노트](./notes/n8n.md)  ⭐ 141162
+  [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.<br /> · 메모: 반복 작업을 시각적 플로우 + 코드로 빠르게 자동화. · [노트](./notes/n8n.md)  ⭐ 141162
 - [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨  ⭐ 113460
 - **Material UI 빠른 컴포넌트 킷**
   [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · [노트](./notes/material-ui.md)  ⭐ 96679
