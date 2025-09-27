@@ -1,23 +1,23 @@
 # 학습 & 스터디 (Learning & Study)
 
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step  ⭐ 72993
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
-- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.  ⭐ 12788
-- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries.  ⭐ 5073
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn  ⭐ 4650
-- [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks  ⭐ 4193
-- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch  ⭐ 3262
-- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python"  ⭐ 2810
-- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — A general fine-tuning kit geared toward diffusion models.  ⭐ 2550
-- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics.  ⭐ 2193
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step  ⭐ 1382
-- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — Examples of matplotlib codes and plots  ⭐ 1201
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book  ⭐ 652
-- [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — STAT 453: Intro to Deep Learning @ UW-Madison (Spring 2020)  ⭐ 574
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules.  ⭐ 500
-- [posit-dev / orbital](https://github.com/posit-dev/orbital) — Turn SciKitLearn pipelines into SQL  ⭐ 101
-- [toss / apps-in-toss-examples](https://github.com/toss/apps-in-toss-examples) — Examples of AppsInToss  ⭐ 83
-- [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — 객체의 역할 책임 협력, 의존성 관리, 도메인은 무엇인가, 제어의 역전 컨테이너 구현, 모노레포, inversify, react, lerna, typescript, express, react-native  ⭐ 12
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--llms-from-scratch.md)  ⭐ 72995
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eriklindernoren--ml-from-scratch.md)  ⭐ 28617
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
+- [tinymce / tinymce](https://github.com/tinymce/tinymce) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/tinymce--tinymce.md)  ⭐ 15873
+- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/lightning-ai--litgpt.md)  ⭐ 12788
+- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--mlxtend.md)  ⭐ 5073
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machine-learning-book.md)  ⭐ 4650
+- [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--pattern_classification.md)  ⭐ 4193
+- [pytorch / executorch](https://github.com/pytorch/executorch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/pytorch--executorch.md)  ⭐ 3262
+- [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--deep-learning-book.md)  ⭐ 2810
+- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bghira--simpletuner.md)  ⭐ 2550
+- [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hesamsheikh--ml-retreat.md)  ⭐ 2193
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--reasoning-from-scratch.md)  ⭐ 1382
+- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--matplotlib-gallery.md)  ⭐ 1201
+- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--machinelearning-qandai-book.md)  ⭐ 652
+- [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--stat453-deep-learning-ss20.md)  ⭐ 574
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/schoero--eslint-plugin-better-tailwindcss.md)  ⭐ 500
+- [posit-dev / orbital](https://github.com/posit-dev/orbital) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/posit-dev--orbital.md)  ⭐ 101
+- [toss / apps-in-toss-examples](https://github.com/toss/apps-in-toss-examples) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/toss--apps-in-toss-examples.md)  ⭐ 83
+- [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/myeongjae-kim--nodejs-tutorial.md)  ⭐ 12

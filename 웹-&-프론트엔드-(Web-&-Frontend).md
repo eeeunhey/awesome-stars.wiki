@@ -1,43 +1,44 @@
 # 웹 & 프론트엔드 (Web & Frontend)
 
-- 🐾 [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — 깃허브 활동으로 키우는 펫 위젯. 프로필/README에 붙여 동기부여!  · `widget` `fun`  ⭐ 1510
-- ⚙️ [n8n-io / n8n](https://github.com/n8n-io/n8n) — 시각적 빌더와 커스텀 코드가 가능한 워크플로 자동화. 자체 호스팅/클라우드, 400+ 통합.  · `automation` `workflow`  ⭐ 141153
-- [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134725
-- [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨  ⭐ 113460
-- 🎨 [mui / material-ui](https://github.com/mui/material-ui) — React용 Material Design UI 컴포넌트. 생산성/접근성/테마화에 강점.  · `react` `ui`  ⭐ 96677
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95491
-- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability  ⭐ 93041
-- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework  ⭐ 69620
-- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
-- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁  ⭐ 24051
-- [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.  ⭐ 19053
-- [rrweb-io / rrweb](https://github.com/rrweb-io/rrweb) — record and replay the web  ⭐ 18600
-- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — A curated list of awesome things related to shadcn/ui.  ⭐ 17582
-- [material-components / material-components-web](https://github.com/material-components/material-components-web) — Modular and customizable Material Design UI components for the web  ⭐ 17105
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.  ⭐ 16165
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — Transform data, train models, and run SQL with marimo — feels like a next-gen reactive notebook, stored as Git-friendly reproducible Python. Deploy as scripts, pipelines, endpoints, and apps. All from an AI-native editor (or your own).  ⭐ 16144
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular  ⭐ 15873
-- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.  ⭐ 12788
-- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor  ⭐ 10924
-- [react95-io / React95](https://github.com/react95-io/React95) — 🌈🕹  Windows 95 style UI component library for React  ⭐ 7043
-- [mui / base-ui](https://github.com/mui/base-ui) — Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.  ⭐ 5719
-- [mui / mui-x](https://github.com/mui/mui-x) — MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!  ⭐ 5463
-- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺  ⭐ 4657
-- [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — Apple's Liquid Glass effect for React  ⭐ 3670
-- [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — :electric_plug: Renderless Containers  ⭐ 2682
-- [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — A high performance, easy to use, rock solid camera library for React Native apps.  ⭐ 2614
-- [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — Cursor Animation Library for React & Next.js  ⭐ 1895
-- [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine  ⭐ 1368
-- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — 🍀 최근 국내 IT 세미나 및 개발자💻  컨퍼런스 영상의 다시 보기👀 링크를 한곳에 정리했습니다!  ⭐ 1118
-- [daangn / seed-design](https://github.com/daangn/seed-design) — The Seed Design System  ⭐ 767
-- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.  ⭐ 726
-- [zce / velite](https://github.com/zce/velite) — Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema.  ⭐ 652
-- [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — 🦀 Zero-runtime CSS-in-JS powered by Rust. Write styled-components syntax, get build-time CSS extraction and full RSC compatibility  ⭐ 504
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules.  ⭐ 500
-- [Assortment / darkmodejs](https://github.com/Assortment/darkmodejs) — Utility package for managing Dark Mode on the web  ⭐ 454
-- [kourge / ts-brand](https://github.com/kourge/ts-brand) — Reusable type branding in TypeScript  ⭐ 405
-- [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — 📋 The library's composable lens operations make it simple to work with deeply nested structures while maintaining type safety, leading to more maintainable and reusable form components.  ⭐ 131
-- [sanity-io / image-url](https://github.com/sanity-io/image-url) — Tools to generate image urls from Sanity content  ⭐ 84
-- [ddoemonn / react-beautiful-color](https://github.com/ddoemonn/react-beautiful-color) — React color picker you can actually customize  ⭐ 53
-- [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — 객체의 역할 책임 협력, 의존성 관리, 도메인은 무엇인가, 제어의 역전 컨테이너 구현, 모노레포, inversify, react, lerna, typescript, express, react-native  ⭐ 12
+- 🐾 **프로필 펫 위젯** · [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · `widget` `fun`  · [note](notes/git-goods--gitanimals.md)  ⭐ 1510
+- ⚙️ **노/로코드 자동화** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · `automation` `workflow`  · [note](notes/n8n-io--n8n.md)  ⭐ 141155
+- [vercel / next.js](https://github.com/vercel/next.js) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--next.js.md)  ⭐ 134726
+- [nodejs / node](https://github.com/nodejs/node) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/nodejs--node.md)  ⭐ 113460
+- [mui / material-ui](https://github.com/mui/material-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--material-ui.md)  ⭐ 96677
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/shadcn-ui--ui.md)  ⭐ 95491
+- [neovim / neovim](https://github.com/neovim/neovim) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/neovim--neovim.md)  ⭐ 93041
+- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hakimel--reveal.js.md)  ⭐ 69620
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/fastapi--full-stack-fastapi-template.md)  ⭐ 38003
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/eriklindernoren--ml-from-scratch.md)  ⭐ 28617
+- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/copilotkit--copilotkit.md)  ⭐ 24052
+- [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/magicuidesign--magicui.md)  ⭐ 19053
+- [rrweb-io / rrweb](https://github.com/rrweb-io/rrweb) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rrweb-io--rrweb.md)  ⭐ 18600
+- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/birobirobiro--awesome-shadcn-ui.md)  ⭐ 17582
+- [material-components / material-components-web](https://github.com/material-components/material-components-web) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/material-components--material-components-web.md)  ⭐ 17105
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/bharathgs--awesome-pytorch-list.md)  ⭐ 16165
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/marimo-team--marimo.md)  ⭐ 16144
+- [tinymce / tinymce](https://github.com/tinymce/tinymce) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/tinymce--tinymce.md)  ⭐ 15873
+- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/lightning-ai--litgpt.md)  ⭐ 12788
+- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/glips--figma-context-mcp.md)  ⭐ 10924
+- [react95-io / React95](https://github.com/react95-io/React95) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/react95-io--react95.md)  ⭐ 7043
+- [mui / base-ui](https://github.com/mui/base-ui) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--base-ui.md)  ⭐ 5719
+- [mui / mui-x](https://github.com/mui/mui-x) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/mui--mui-x.md)  ⭐ 5463
+- [orval-labs / orval](https://github.com/orval-labs/orval) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/orval-labs--orval.md)  ⭐ 4657
+- [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rdev--liquid-glass-react.md)  ⭐ 3670
+- [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/renatorib--react-powerplug.md)  ⭐ 2682
+- [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/teslamotors--react-native-camera-kit.md)  ⭐ 2614
+- [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/ui-layouts--cursify.md)  ⭐ 1895
+- [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/fastplotlib--fastplotlib.md)  ⭐ 1368
+- [hibuz / dev-conf-replay](https://github.com/hibuz/dev-conf-replay) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/hibuz--dev-conf-replay.md)  ⭐ 1118
+- [daangn / seed-design](https://github.com/daangn/seed-design) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/daangn--seed-design.md)  ⭐ 767
+- [vercel / ai-elements](https://github.com/vercel/ai-elements) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/vercel--ai-elements.md)  ⭐ 726
+- [zce / velite](https://github.com/zce/velite) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/zce--velite.md)  ⭐ 652
+- [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/digitecgalaxus--next-yak.md)  ⭐ 504
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/schoero--eslint-plugin-better-tailwindcss.md)  ⭐ 500
+- [Assortment / darkmodejs](https://github.com/Assortment/darkmodejs) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/assortment--darkmodejs.md)  ⭐ 454
+- [kourge / ts-brand](https://github.com/kourge/ts-brand) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/kourge--ts-brand.md)  ⭐ 405
+- [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/react-hook-form--lenses.md)  ⭐ 131
+- [sanity-io / image-url](https://github.com/sanity-io/image-url) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/sanity-io--image-url.md)  ⭐ 84
+- [ddoemonn / react-beautiful-color](https://github.com/ddoemonn/react-beautiful-color) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/ddoemonn--react-beautiful-color.md)  ⭐ 53
+- [rasbt / build-your-own-x](https://github.com/rasbt/build-your-own-x) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/rasbt--build-your-own-x.md)  ⭐ 27
+- [myeongjae-kim / nodejs-tutorial](https://github.com/myeongjae-kim/nodejs-tutorial) — > 이 파일은 자동 생성되며, **수정 내용은 보존**됩니다. 스크립트가 덮어쓰지 않습니다.  · [note](notes/myeongjae-kim--nodejs-tutorial.md)  ⭐ 12
