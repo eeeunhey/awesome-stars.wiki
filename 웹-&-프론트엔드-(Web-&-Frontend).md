@@ -1,11 +1,11 @@
 # 웹 & 프론트엔드 (Web & Frontend)
 
-- [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141158
+- [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ⭐ 141157
 - [vercel / next.js](https://github.com/vercel/next.js) — The React Framework  ⭐ 134726
 - [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.  ⭐ 96678
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95493
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.  ⭐ 95492
 - [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability  ⭐ 93040
-- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents  ⭐ 39805
+- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents  ⭐ 39806
 - [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.  ⭐ 38003
 - [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.  ⭐ 28617
 - [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁  ⭐ 24053
