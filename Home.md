@@ -1,6 +1,6 @@
 # ⭐ Starred Repos (자동 생성)
 
-> 마지막 업데이트(한국 시간): 2025 10 10 오전 12:36 KST
+> 마지막 업데이트(한국 시간): 2025 10 11 오전 12:24 KST
 
 - [[확장 & 기타 (Extensions & Others)|확장-&-기타-(Extensions-&-Others)]] (19)
 - [[자동화 (Automation)|자동화-(Automation)]] (63)
