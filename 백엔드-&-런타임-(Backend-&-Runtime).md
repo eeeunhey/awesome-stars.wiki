@@ -1,68 +1,68 @@
 # 백엔드 & 런타임 (Backend & Runtime)
 
-- [kamranahmedse / developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. · 메모:   ⭐ 340429
-- [jwasham / coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. · 메모:   ⭐ 331126
-- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 182060
-- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 148934
-- [yt-dlp / yt-dlp](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader · 메모:   ⭐ 130769
-- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 116515
-- [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ · 메모:   ⭐ 113785
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. · 메모:   ⭐ 97715
-- **Material UI 빠른 컴포넌트 킷** · [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · 메모:  · [노트](notes/material-ui.md)  ⭐ 96797
-- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability · 메모:   ⭐ 93473
-- [oven-sh / bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one · 메모:   ⭐ 81443
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · 메모:   ⭐ 75498
-- [nektos / act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀 · 메모:   ⭐ 66334
-- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 42787
-- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 38328
-- [HeyPuter / puter](https://github.com/HeyPuter/puter) — 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. · 메모:   ⭐ 36827
-- [agno-agi / agno](https://github.com/agno-agi/agno) — The multi-agent framework, runtime and UI built for speed. · 메모:   ⭐ 34375
-- [xyflow / xyflow](https://github.com/xyflow/xyflow) — React Flow | Svelte Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev) or Svelte (https://svelteflow.dev). Ready out-of-the-box and infinitely customizable. · 메모:   ⭐ 32810
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 28785
-- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26021
-- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server · 메모:   ⭐ 23597
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents · 메모:   ⭐ 23437
-- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 22556
-- [microsoft / typescript-go](https://github.com/microsoft/typescript-go) — Staging repo for development of native port of TypeScript · 메모:   ⭐ 22440
-- [PrefectHQ / prefect](https://github.com/PrefectHQ/prefect) — Prefect is a workflow orchestration framework for building resilient data pipelines in Python. · 메모:   ⭐ 20583
+- [kamranahmedse / developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. · 메모:   ⭐ 340773
+- [jwasham / coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. · 메모:   ⭐ 331174
+- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 182088
+- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 149300
+- [yt-dlp / yt-dlp](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader · 메모:   ⭐ 130890
+- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 116603
+- [nodejs / node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ · 메모:   ⭐ 113808
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. · 메모:   ⭐ 97796
+- **Material UI 빠른 컴포넌트 킷** · [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · 메모:  · [노트](notes/material-ui.md)  ⭐ 96800
+- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability · 메모:   ⭐ 93502
+- [oven-sh / bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one · 메모:   ⭐ 81502
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · 메모:   ⭐ 75583
+- [nektos / act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀 · 메모:   ⭐ 66355
+- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 42803
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 38355
+- [HeyPuter / puter](https://github.com/HeyPuter/puter) — 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. · 메모:   ⭐ 36832
+- [agno-agi / agno](https://github.com/agno-agi/agno) — The multi-agent framework, runtime and UI built for speed. · 메모:   ⭐ 34422
+- [xyflow / xyflow](https://github.com/xyflow/xyflow) — React Flow | Svelte Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev) or Svelte (https://svelteflow.dev). Ready out-of-the-box and infinitely customizable. · 메모:   ⭐ 32863
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 28794
+- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26030
+- [github / github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server · 메모:   ⭐ 23648
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents · 메모:   ⭐ 23456
+- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 22570
+- [microsoft / typescript-go](https://github.com/microsoft/typescript-go) — Staging repo for development of native port of TypeScript · 메모:   ⭐ 22456
+- [PrefectHQ / prefect](https://github.com/PrefectHQ/prefect) — Prefect is a workflow orchestration framework for building resilient data pipelines in Python. · 메모:   ⭐ 20588
 - [TransformerOptimus / SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. · 메모:   ⭐ 16783
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 16410
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16185
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 15895
-- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · 메모:   ⭐ 12837
-- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12283
-- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 11225
-- [jwasham / computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) — Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization. · 메모:   ⭐ 8849
-- [Project-OSRM / osrm-backend](https://github.com/Project-OSRM/osrm-backend) — Open Source Routing Machine - C++ backend · 메모:   ⭐ 7148
-- [evilmartians / lefthook](https://github.com/evilmartians/lefthook) — Fast and powerful Git hooks manager for any type of projects. · 메모:   ⭐ 6727
-- [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python · 메모:   ⭐ 6365
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 16433
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16186
+- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 15900
+- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · 메모:   ⭐ 12839
+- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12285
+- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 11244
+- [jwasham / computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) — Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization. · 메모:   ⭐ 8850
+- [Project-OSRM / osrm-backend](https://github.com/Project-OSRM/osrm-backend) — Open Source Routing Machine - C++ backend · 메모:   ⭐ 7150
+- [evilmartians / lefthook](https://github.com/evilmartians/lefthook) — Fast and powerful Git hooks manager for any type of projects. · 메모:   ⭐ 6737
+- [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python · 메모:   ⭐ 6367
 - [tony9402 / baekjoon](https://github.com/tony9402/baekjoon) — 코딩테스트 대비 문제집(Baekjoon Online Judge) · 메모:   ⭐ 6292
-- [timeseriesAI / tsai](https://github.com/timeseriesAI/tsai) — Time series Timeseries Deep Learning Machine Learning Python Pytorch  fastai | State-of-the-art Deep Learning library  for Time Series and Sequences in Pytorch / fastai · 메모:   ⭐ 5830
-- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries. · 메모:   ⭐ 5079
-- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4731
+- [timeseriesAI / tsai](https://github.com/timeseriesAI/tsai) — Time series Timeseries Deep Learning Machine Learning Python Pytorch  fastai | State-of-the-art Deep Learning library  for Time Series and Sequences in Pytorch / fastai · 메모:   ⭐ 5831
+- [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries. · 메모:   ⭐ 5078
+- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4736
 - [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks · 메모:   ⭐ 4199
-- [google-deepmind / gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind · 메모:   ⭐ 3761
-- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 3588
-- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch · 메모:   ⭐ 3303
-- [mne-tools / mne-python](https://github.com/mne-tools/mne-python) — MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python · 메모:   ⭐ 3091
+- [google-deepmind / gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind · 메모:   ⭐ 3764
+- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 3595
+- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch · 메모:   ⭐ 3306
+- [mne-tools / mne-python](https://github.com/mne-tools/mne-python) — MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python · 메모:   ⭐ 3095
 - [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python" · 메모:   ⭐ 2812
-- [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — A high performance, easy to use, rock solid camera library for React Native apps. · 메모:   ⭐ 2618
-- [coin-or / pulp](https://github.com/coin-or/pulp) — A python Linear Programming API · 메모:   ⭐ 2347
+- [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — A high performance, easy to use, rock solid camera library for React Native apps. · 메모:   ⭐ 2619
+- [coin-or / pulp](https://github.com/coin-or/pulp) — A python Linear Programming API · 메모:   ⭐ 2348
 - [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics. · 메모:   ⭐ 2207
-- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2090
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step · 메모:   ⭐ 1714
+- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2092
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step · 메모:   ⭐ 1724
 - [microsoft / KBLaM](https://github.com/microsoft/KBLaM) — Official Implementation of "KBLaM: Knowledge Base augmented Language Model" · 메모:   ⭐ 1408
 - [lotus-data / lotus](https://github.com/lotus-data/lotus) — Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code · 메모:   ⭐ 1315
-- [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information · 메모:   ⭐ 933
-- [suekou / mcp-notion-server](https://github.com/suekou/mcp-notion-server) — No description provided. · 메모:   ⭐ 825
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book · 메모:   ⭐ 665
+- [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information · 메모:   ⭐ 934
+- [suekou / mcp-notion-server](https://github.com/suekou/mcp-notion-server) — No description provided. · 메모:   ⭐ 824
+- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book · 메모:   ⭐ 666
 - [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — STAT 453: Intro to Deep Learning @ UW-Madison (Spring 2020) · 메모:   ⭐ 574
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 512
-- [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — 🦀 Zero-runtime CSS-in-JS powered by Rust. Write styled-components syntax, get build-time CSS extraction and full RSC compatibility · 메모:   ⭐ 510
-- [AtticusZeller / fastapi_supabase_template](https://github.com/AtticusZeller/fastapi_supabase_template) — 👏fastapi deeply integrates with supabase，auth，curd postgresql，file upload ，etc  ， all in one😎，inspired by full stack fastapi postgresql · 메모:   ⭐ 297
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 513
+- [DigitecGalaxus / next-yak](https://github.com/DigitecGalaxus/next-yak) — 🦀 Zero-runtime CSS-in-JS powered by Rust. Write styled-components syntax, get build-time CSS extraction and full RSC compatibility · 메모:   ⭐ 511
+- [AtticusZeller / fastapi_supabase_template](https://github.com/AtticusZeller/fastapi_supabase_template) — 👏fastapi deeply integrates with supabase，auth，curd postgresql，file upload ，etc  ， all in one😎，inspired by full stack fastapi postgresql · 메모:   ⭐ 298
 - [jerry800416 / 3D-bin-packing](https://github.com/jerry800416/3D-bin-packing) — 3D Bin Packing improvements based on https://github.com/enzoruiz/3dbinpacking · 메모:   ⭐ 235
-- [Brooooooklyn / simple-git](https://github.com/Brooooooklyn/simple-git) — Simple and fast git helper functions. · 메모:   ⭐ 178
-- [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — 📋 The library's composable lens operations make it simple to work with deeply nested structures while maintaining type safety, leading to more maintainable and reusable form components. · 메모:   ⭐ 134
+- [Brooooooklyn / simple-git](https://github.com/Brooooooklyn/simple-git) — Simple and fast git helper functions. · 메모:   ⭐ 179
+- [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — 📋 The library's composable lens operations make it simple to work with deeply nested structures while maintaining type safety, leading to more maintainable and reusable form components. · 메모:   ⭐ 135
 - [posit-dev / orbital](https://github.com/posit-dev/orbital) — Turn SciKitLearn pipelines into SQL · 메모:   ⭐ 102
 - [toss / es-toolkit-codemod](https://github.com/toss/es-toolkit-codemod) — A codemod to transform lodash imports to es-toolkit/compat imports · 메모:   ⭐ 33
 - [MagedSaeed / generate-sequences](https://github.com/MagedSaeed/generate-sequences) — A python package made to generate sequences (greedy and beam-search) from Pytorch (not necessarily HF transformers) models. · 메모:   ⭐ 18
