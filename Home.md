@@ -1,6 +1,6 @@
 # ⭐ Starred Repos (자동 생성)
 
-> 마지막 업데이트(한국 시간): 2025 10 28 오전 12:27 KST
+> 마지막 업데이트(한국 시간): 2025 10 29 오전 12:29 KST
 
 - [[확장 & 기타 (Extensions & Others)|확장-&-기타-(Extensions-&-Others)]] (21)
 - [[자동화 (Automation)|자동화-(Automation)]] (66)
@@ -12,5 +12,5 @@
 - [[백엔드 & 런타임 (Backend & Runtime)|백엔드-&-런타임-(Backend-&-Runtime)]] (68)
 - [[시각화 & 도구 (Visualization & Tool)|시각화-&-도구-(Visualization-&-Tool)]] (12)
 - [[데이터 & 처리 (Data & Processing)|데이터-&-처리-(Data-&-Processing)]] (17)
-- [[기타 / 미분류|기타---미분류]] (7)
+- [[기타 / 미분류|기타---미분류]] (8)
 
