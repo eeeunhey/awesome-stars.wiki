@@ -1,60 +1,60 @@
 # 인공지능 / 머신러닝 (AI / ML)
 
-- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 182710
-- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 155986
-- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 118817
-- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · 메모:   ⭐ 78576
-- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework · 메모:   ⭐ 69825
-- [scikit-learn / scikit-learn](https://github.com/scikit-learn/scikit-learn) — scikit-learn: machine learning in Python · 메모:   ⭐ 64019
-- [FoundationAgents / MetaGPT](https://github.com/FoundationAgents/MetaGPT) — 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming · 메모:   ⭐ 59431
-- [microsoft / autogen](https://github.com/microsoft/autogen) — A programming framework for agentic AI · 메모:   ⭐ 51647
-- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents · 메모:   ⭐ 44843
-- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 43191
-- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 40353
-- [HeyPuter / puter](https://github.com/HeyPuter/puter) — 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. · 메모:   ⭐ 37214
-- [sst / opencode](https://github.com/sst/opencode) — The AI coding agent built for the terminal. · 메모:   ⭐ 32690
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 29142
-- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26277
-- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁 · 메모:   ⭐ 24907
-- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents · 메모:   ⭐ 24042
-- [eyaltoledano / claude-task-master](https://github.com/eyaltoledano/claude-task-master) — An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. · 메모:   ⭐ 23647
-- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 22953
-- [microsoft / unilm](https://github.com/microsoft/unilm) — Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities · 메모:   ⭐ 21829
-- [rasbt / deeplearning-models](https://github.com/rasbt/deeplearning-models) — A collection of various deep learning architectures, models, and tips · 메모:   ⭐ 17291
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17180
-- [TransformerOptimus / SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. · 메모:   ⭐ 16859
-- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16239
+- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 182738
+- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 156224
+- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 118905
+- [rasbt / LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · 메모:   ⭐ 78642
+- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework · 메모:   ⭐ 69835
+- [scikit-learn / scikit-learn](https://github.com/scikit-learn/scikit-learn) — scikit-learn: machine learning in Python · 메모:   ⭐ 64025
+- [FoundationAgents / MetaGPT](https://github.com/FoundationAgents/MetaGPT) — 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming · 메모:   ⭐ 59462
+- [microsoft / autogen](https://github.com/microsoft/autogen) — A programming framework for agentic AI · 메모:   ⭐ 51673
+- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents · 메모:   ⭐ 44901
+- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 43201
+- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 40390
+- [HeyPuter / puter](https://github.com/HeyPuter/puter) — 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. · 메모:   ⭐ 37229
+- [sst / opencode](https://github.com/sst/opencode) — The AI coding agent built for the terminal. · 메모:   ⭐ 32805
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 29152
+- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26284
+- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁 · 메모:   ⭐ 24931
+- [e2b-dev / awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — A list of AI autonomous agents · 메모:   ⭐ 24072
+- [eyaltoledano / claude-task-master](https://github.com/eyaltoledano/claude-task-master) — An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. · 메모:   ⭐ 23678
+- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 22965
+- [microsoft / unilm](https://github.com/microsoft/unilm) — Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities · 메모:   ⭐ 21834
+- [rasbt / deeplearning-models](https://github.com/rasbt/deeplearning-models) — A collection of various deep learning architectures, models, and tips · 메모:   ⭐ 17292
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17198
+- [TransformerOptimus / SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. · 메모:   ⭐ 16863
+- [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16242
 - [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 15958
-- [camel-ai / camel](https://github.com/camel-ai/camel) — 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org · 메모:   ⭐ 14787
-- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · 메모:   ⭐ 12915
-- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12356
-- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 11768
-- [boson-ai / higgs-audio](https://github.com/boson-ai/higgs-audio) — Text-audio foundation model from Boson AI · 메모:   ⭐ 7620
-- [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python · 메모:   ⭐ 6384
+- [camel-ai / camel](https://github.com/camel-ai/camel) — 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org · 메모:   ⭐ 14797
+- [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · 메모:   ⭐ 12918
+- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12360
+- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 11783
+- [boson-ai / higgs-audio](https://github.com/boson-ai/higgs-audio) — Text-audio foundation model from Boson AI · 메모:   ⭐ 7624
+- [scikit-image / scikit-image](https://github.com/scikit-image/scikit-image) — Image processing in Python · 메모:   ⭐ 6383
 - [timeseriesAI / tsai](https://github.com/timeseriesAI/tsai) — Time series Timeseries Deep Learning Machine Learning Python Pytorch  fastai | State-of-the-art Deep Learning library  for Time Series and Sequences in Pytorch / fastai · 메모:   ⭐ 5866
 - [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries. · 메모:   ⭐ 5083
-- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4866
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn · 메모:   ⭐ 4788
-- [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks · 메모:   ⭐ 4203
-- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 3931
-- [google-deepmind / gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind · 메모:   ⭐ 3808
-- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch · 메모:   ⭐ 3501
-- [PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) — Environments for LLM Reinforcement Learning · 메모:   ⭐ 3481
+- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4871
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn · 메모:   ⭐ 4790
+- [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks · 메모:   ⭐ 4204
+- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 3938
+- [google-deepmind / gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind · 메모:   ⭐ 3809
+- [pytorch / executorch](https://github.com/pytorch/executorch) — On-device AI across mobile, embedded and edge for PyTorch · 메모:   ⭐ 3508
+- [PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) — Environments for LLM Reinforcement Learning · 메모:   ⭐ 3485
 - [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python" · 메모:   ⭐ 2813
 - [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — :electric_plug: Renderless Containers · 메모:   ⭐ 2681
-- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — A general fine-tuning kit geared toward diffusion models. · 메모:   ⭐ 2598
-- [supabase-community / supabase-mcp](https://github.com/supabase-community/supabase-mcp) — Connect Supabase to your AI assistants · 메모:   ⭐ 2266
+- [bghira / SimpleTuner](https://github.com/bghira/SimpleTuner) — A general fine-tuning kit geared toward diffusion models. · 메모:   ⭐ 2599
+- [supabase-community / supabase-mcp](https://github.com/supabase-community/supabase-mcp) — Connect Supabase to your AI assistants · 메모:   ⭐ 2267
 - [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics. · 메모:   ⭐ 2228
-- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step · 메모:   ⭐ 1945
-- [lotus-data / lotus](https://github.com/lotus-data/lotus) — AI-Powered Data Processing: Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code · 메모:   ⭐ 1340
-- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. · 메모:   ⭐ 1033
-- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book · 메모:   ⭐ 680
+- [rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) — Implement a reasoning LLM in PyTorch from scratch, step by step · 메모:   ⭐ 1949
+- [lotus-data / lotus](https://github.com/lotus-data/lotus) — AI-Powered Data Processing: Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code · 메모:   ⭐ 1339
+- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. · 메모:   ⭐ 1036
+- [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book · 메모:   ⭐ 681
 - [zce / velite](https://github.com/zce/velite) — Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema. · 메모:   ⭐ 668
 - [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — STAT 453: Intro to Deep Learning @ UW-Madison (Spring 2020) · 메모:   ⭐ 575
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 548
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 549
 - [Xilinx / Vitis-AI-Tutorials](https://github.com/Xilinx/Vitis-AI-Tutorials) — No description provided. · 메모:   ⭐ 477
-- [panaversity / learn-low-code-agentic-ai](https://github.com/panaversity/learn-low-code-agentic-ai) — Low-Code Full-Stack Agentic AI Development using LLMs, n8n, Loveable, UXPilot, Supabase and MCP. Class Videos: https://www.youtube.com/playlist?list=PL0vKVrkG4hWq5T6yqCtUL7ol9rDuEyzBH · 메모:   ⭐ 387
-- [AtticusZeller / fastapi_supabase_template](https://github.com/AtticusZeller/fastapi_supabase_template) — 👏fastapi deeply integrates with supabase，auth，curd postgresql，file upload ，etc  ， all in one😎，inspired by full stack fastapi postgresql · 메모:   ⭐ 311
+- [panaversity / learn-low-code-agentic-ai](https://github.com/panaversity/learn-low-code-agentic-ai) — Low-Code Full-Stack Agentic AI Development using LLMs, n8n, Loveable, UXPilot, Supabase and MCP. Class Videos: https://www.youtube.com/playlist?list=PL0vKVrkG4hWq5T6yqCtUL7ol9rDuEyzBH · 메모:   ⭐ 388
+- [AtticusZeller / fastapi_supabase_template](https://github.com/AtticusZeller/fastapi_supabase_template) — 👏fastapi deeply integrates with supabase，auth，curd postgresql，file upload ，etc  ， all in one😎，inspired by full stack fastapi postgresql · 메모:   ⭐ 312
 - [rasbt / RAGs](https://github.com/rasbt/RAGs) — RAGs: Simple implementations of Retrieval Augmented Generation (RAG) Systems · 메모:   ⭐ 140
 - [react-hook-form / lenses](https://github.com/react-hook-form/lenses) — 📋 The library's composable lens operations make it simple to work with deeply nested structures while maintaining type safety, leading to more maintainable and reusable form components. · 메모:   ⭐ 137
 - [d-kleine / NER_decoder](https://github.com/d-kleine/NER_decoder) — Named Entity Recognition with an decoder-only (autoregressive) LLM using HuggingFace · 메모:   ⭐ 44
