@@ -1,21 +1,21 @@
 # 학습 & 스터디 (Learning & Study)
 
-- [jwasham / coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. · 메모:   ⭐ 334080
-- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework · 메모:   ⭐ 69875
-- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 40795
-- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 23048
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17487
+- [jwasham / coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. · 메모:   ⭐ 334170
+- [hakimel / reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework · 메모:   ⭐ 69881
+- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 40827
+- [kestra-io / kestra](https://github.com/kestra-io/kestra) — Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable. · 메모:   ⭐ 23054
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17510
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16266
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 15984
-- [jwasham / computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) — Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization. · 메모:   ⭐ 8879
-- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn · 메모:   ⭐ 4817
+- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 15986
+- [jwasham / computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) — Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization. · 메모:   ⭐ 8881
+- [rasbt / machine-learning-book](https://github.com/rasbt/machine-learning-book) — Code Repository for Machine Learning with PyTorch and Scikit-Learn · 메모:   ⭐ 4823
 - [rasbt / pattern_classification](https://github.com/rasbt/pattern_classification) — A collection of tutorials and examples for solving and understanding machine learning and pattern classification tasks · 메모:   ⭐ 4204
 - [rasbt / deep-learning-book](https://github.com/rasbt/deep-learning-book) — Repository for "Introduction to Artificial Neural Networks and Deep Learning: A Practical Guide with Applications in Python" · 메모:   ⭐ 2814
 - [hesamsheikh / ml-retreat](https://github.com/hesamsheikh/ml-retreat) — Machine Learning Journal for Intermediate to Advanced Topics. · 메모:   ⭐ 2243
-- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — Examples of matplotlib codes and plots · 메모:   ⭐ 1205
+- [rasbt / matplotlib-gallery](https://github.com/rasbt/matplotlib-gallery) — Examples of matplotlib codes and plots · 메모:   ⭐ 1206
 - [rasbt / MachineLearning-QandAI-book](https://github.com/rasbt/MachineLearning-QandAI-book) — Machine Learning Q and AI book · 메모:   ⭐ 684
 - [rasbt / stat453-deep-learning-ss20](https://github.com/rasbt/stat453-deep-learning-ss20) — STAT 453: Intro to Deep Learning @ UW-Madison (Spring 2020) · 메모:   ⭐ 575
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 562
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 561
 - [Xilinx / Vitis-AI-Tutorials](https://github.com/Xilinx/Vitis-AI-Tutorials) — No description provided. · 메모:   ⭐ 479
 - [glouppe / tutorials-scikit-learn](https://github.com/glouppe/tutorials-scikit-learn) — Scikit-Learn tutorials · 메모:   ⭐ 131
 - [toss / apps-in-toss-examples](https://github.com/toss/apps-in-toss-examples) — Examples of AppsInToss · 메모:   ⭐ 104
