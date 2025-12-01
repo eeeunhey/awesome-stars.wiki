@@ -1,22 +1,22 @@
 # 확장 & 기타 (Extensions & Others)
 
-- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 183058
-- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 159675
-- [yt-dlp / yt-dlp](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader · 메모:   ⭐ 136717
-- [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development · 메모:   ⭐ 52204
-- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 39458
-- [AutomaApp / automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks · 메모:   ⭐ 20699
+- [ohmyzsh / ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃   A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. · 메모:   ⭐ 183070
+- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 159882
+- [yt-dlp / yt-dlp](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader · 메모:   ⭐ 136817
+- [github / spec-kit](https://github.com/github/spec-kit) — 💫 Toolkit to help you get started with Spec-Driven Development · 메모:   ⭐ 52429
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 39479
+- [AutomaApp / automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks · 메모:   ⭐ 20701
 - [bharathgs / Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. · 메모:   ⭐ 16272
-- [lowlighter / metrics](https://github.com/lowlighter/metrics) — 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! · 메모:   ⭐ 15708
-- [vercel / vercel](https://github.com/vercel/vercel) — Develop. Preview. Ship. · 메모:   ⭐ 14431
-- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12395
-- [actions / starter-workflows](https://github.com/actions/starter-workflows) — Accelerating new GitHub Actions workflows · 메모:   ⭐ 10934
+- [lowlighter / metrics](https://github.com/lowlighter/metrics) — 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! · 메모:   ⭐ 15714
+- [vercel / vercel](https://github.com/vercel/vercel) — Develop. Preview. Ship. · 메모:   ⭐ 14441
+- [PaddlePaddle / PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award. · 메모:   ⭐ 12398
+- [actions / starter-workflows](https://github.com/actions/starter-workflows) — Accelerating new GitHub Actions workflows · 메모:   ⭐ 10935
 - [rasbt / mlxtend](https://github.com/rasbt/mlxtend) — A library of extension and helper modules for Python's data analysis and machine learning libraries. · 메모:   ⭐ 5083
-- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4944
-- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2320
-- [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — 🐣 깃허브 활동으로 펫을 키우세요 / Have pet in your github · 메모:   ⭐ 1554
+- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4949
+- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2324
+- [git-goods / gitanimals](https://github.com/git-goods/gitanimals) — 🐣 깃허브 활동으로 펫을 키우세요 / Have pet in your github · 메모:   ⭐ 1556
 - [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information · 메모:   ⭐ 937
-- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 566
+- [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 568
 - [lyqht / awesome-supabase](https://github.com/lyqht/awesome-supabase) — Official awesome-list of Supabase Starters & Resources ⚡️ · 메모:   ⭐ 413
 - [AtticusZeller / fastapi_supabase_template](https://github.com/AtticusZeller/fastapi_supabase_template) — 👏fastapi deeply integrates with supabase，auth，curd postgresql，file upload ，etc  ， all in one😎，inspired by full stack fastapi postgresql · 메모:   ⭐ 322
 - [Brooooooklyn / simple-git](https://github.com/Brooooooklyn/simple-git) — Simple and fast git helper functions. · 메모:   ⭐ 179
