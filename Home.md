@@ -1,11 +1,11 @@
 # ⭐ Starred Repos (자동 생성)
 
-> 마지막 업데이트(한국 시간): 2025 12 05 오전 12:31 KST
+> 마지막 업데이트(한국 시간): 2025 12 06 오전 12:30 KST
 
 - [[확장 & 기타 (Extensions & Others)|확장-&-기타-(Extensions-&-Others)]] (22)
 - [[자동화 (Automation)|자동화-(Automation)]] (72)
 - [[웹 & 프론트엔드 (Web & Frontend)|웹-&-프론트엔드-(Web-&-Frontend)]] (55)
-- [[인공지능 / 머신러닝 (AI / ML)|인공지능---머신러닝-(AI---ML)]] (63)
+- [[인공지능 / 머신러닝 (AI / ML)|인공지능---머신러닝-(AI---ML)]] (62)
 - [[리소스 / 자료 모음 (Resources)|리소스---자료-모음-(Resources)]] (23)
 - [[학습 & 스터디 (Learning & Study)|학습-&-스터디-(Learning-&-Study)]] (21)
 - [[디자인 & AI 연동 (Design & AI Integration)|디자인-&-AI-연동-(Design-&-AI-Integration)]] (57)
