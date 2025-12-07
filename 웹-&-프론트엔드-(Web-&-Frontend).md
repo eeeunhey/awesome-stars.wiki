@@ -1,46 +1,46 @@
 # 웹 & 프론트엔드 (Web & Frontend)
 
-- [kamranahmedse / developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. · 메모:   ⭐ 344951
-- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 160931
-- [vercel / next.js](https://github.com/vercel/next.js) — The React Framework · 메모:   ⭐ 136267
-- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 120698
-- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. · 메모:   ⭐ 101332
-- **Material UI 빠른 컴포넌트 킷** · [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · 메모:  · [노트](notes/material-ui.md)  ⭐ 97418
-- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability · 메모:   ⭐ 94762
-- [oven-sh / bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one · 메모:   ⭐ 84312
-- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents · 메모:   ⭐ 46085
-- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 43439
-- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 41098
-- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 39600
-- [xyflow / xyflow](https://github.com/xyflow/xyflow) — React Flow | Svelte Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev) or Svelte (https://svelteflow.dev). Ready out-of-the-box and infinitely customizable. · 메모:   ⭐ 34078
-- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 29717
-- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26485
-- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁 · 메모:   ⭐ 25268
-- [microsoft / unilm](https://github.com/microsoft/unilm) — Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities · 메모:   ⭐ 21869
-- [AutomaApp / automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks · 메모:   ⭐ 20728
-- [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source. · 메모:   ⭐ 19612
-- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — A curated list of awesome things related to shadcn/ui. · 메모:   ⭐ 18350
-- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17640
-- [fastapi / sqlmodel](https://github.com/fastapi/sqlmodel) — SQL databases in Python, designed for simplicity, compatibility, and robustness. · 메모:   ⭐ 17248
-- [material-components / material-components-web](https://github.com/material-components/material-components-web) — Modular and customizable Material Design UI components for the web · 메모:   ⭐ 17112
-- [TransformerOptimus / SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. · 메모:   ⭐ 16918
-- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 16003
+- [kamranahmedse / developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. · 메모:   ⭐ 344999
+- **n8n — 내가 쓰는 자동화 허브** · [n8n-io / n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 메모:  · [노트](notes/n8n.md)  ⭐ 161100
+- [vercel / next.js](https://github.com/vercel/next.js) — The React Framework · 메모:   ⭐ 136283
+- [langgenius / dify](https://github.com/langgenius/dify) — Production-ready platform for agentic workflow development. · 메모:   ⭐ 120764
+- [shadcn-ui / ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. · 메모:   ⭐ 101376
+- **Material UI 빠른 컴포넌트 킷** · [mui / material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. · 메모:  · [노트](notes/material-ui.md)  ⭐ 97422
+- [neovim / neovim](https://github.com/neovim/neovim) — Vim-fork focused on extensibility and usability · 메모:   ⭐ 94787
+- [oven-sh / bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one · 메모:   ⭐ 84481
+- [microsoft / ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 12 Lessons to Get Started Building AI Agents · 메모:   ⭐ 46147
+- [apache / airflow](https://github.com/apache/airflow) — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows · 메모:   ⭐ 43445
+- [crewAIInc / crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · 메모:   ⭐ 41118
+- [fastapi / full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · 메모:   ⭐ 39621
+- [xyflow / xyflow](https://github.com/xyflow/xyflow) — React Flow | Svelte Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev) or Svelte (https://svelteflow.dev). Ready out-of-the-box and infinitely customizable. · 메모:   ⭐ 34091
+- [eriklindernoren / ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. · 메모:   ⭐ 29743
+- [labring / FastGPT](https://github.com/labring/FastGPT) — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. · 메모:   ⭐ 26494
+- [CopilotKit / CopilotKit](https://github.com/CopilotKit/CopilotKit) — React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁 · 메모:   ⭐ 25282
+- [microsoft / unilm](https://github.com/microsoft/unilm) — Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities · 메모:   ⭐ 21871
+- [AutomaApp / automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks · 메모:   ⭐ 20729
+- [magicuidesign / magicui](https://github.com/magicuidesign/magicui) — UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source. · 메모:   ⭐ 19618
+- [birobirobiro / awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) — A curated list of awesome things related to shadcn/ui. · 메모:   ⭐ 18356
+- [marimo-team / marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · 메모:   ⭐ 17656
+- [fastapi / sqlmodel](https://github.com/fastapi/sqlmodel) — SQL databases in Python, designed for simplicity, compatibility, and robustness. · 메모:   ⭐ 17255
+- [material-components / material-components-web](https://github.com/material-components/material-components-web) — Modular and customizable Material Design UI components for the web · 메모:   ⭐ 17113
+- [TransformerOptimus / SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. · 메모:   ⭐ 16920
+- [tinymce / tinymce](https://github.com/tinymce/tinymce) — The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular · 메모:   ⭐ 16005
 - [Lightning-AI / litgpt](https://github.com/Lightning-AI/litgpt) — 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · 메모:   ⭐ 13002
-- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 12094
-- [react95-io / React95](https://github.com/react95-io/React95) — 🌈🕹  Windows 95 style UI component library for React · 메모:   ⭐ 7095
-- [mui / base-ui](https://github.com/mui/base-ui) — Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI. · 메모:   ⭐ 6453
+- [GLips / Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) — MCP server to provide Figma layout information to AI coding agents like Cursor · 메모:   ⭐ 12104
+- [react95-io / React95](https://github.com/react95-io/React95) — 🌈🕹  Windows 95 style UI component library for React · 메모:   ⭐ 7096
+- [mui / base-ui](https://github.com/mui/base-ui) — Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI. · 메모:   ⭐ 6500
 - [mui / mui-x](https://github.com/mui/mui-x) — MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more! · 메모:   ⭐ 5545
-- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4981
-- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 4132
-- [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — Apple's Liquid Glass effect for React · 메모:   ⭐ 4121
+- [orval-labs / orval](https://github.com/orval-labs/orval) — orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. 🍺 · 메모:   ⭐ 4986
+- [VoltAgent / voltagent](https://github.com/VoltAgent/voltagent) — Open Source TypeScript AI Agent Framework with built-in LLM Observability · 메모:   ⭐ 4137
+- [rdev / liquid-glass-react](https://github.com/rdev/liquid-glass-react) — Apple's Liquid Glass effect for React · 메모:   ⭐ 4127
 - [renatorib / react-powerplug](https://github.com/renatorib/react-powerplug) — :electric_plug: Renderless Containers · 메모:   ⭐ 2680
 - [teslamotors / react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) — A high performance, easy to use, rock solid camera library for React Native apps. · 메모:   ⭐ 2638
-- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2336
+- [haydenbleasel / ultracite](https://github.com/haydenbleasel/ultracite) — A highly opinionated, zero-configuration linter and formatter. · 메모:   ⭐ 2341
 - [ui-layouts / cursify](https://github.com/ui-layouts/cursify) — Cursor Animation Library for React & Next.js · 메모:   ⭐ 1906
-- [aleclarson / vite-tsconfig-paths](https://github.com/aleclarson/vite-tsconfig-paths) — Support for TypeScript's path mapping in Vite · 메모:   ⭐ 1568
-- [lotus-data / lotus](https://github.com/lotus-data/lotus) — AI-Powered Data Processing: Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code · 메모:   ⭐ 1473
-- [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine · 메모:   ⭐ 1414
-- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. · 메모:   ⭐ 1225
+- [aleclarson / vite-tsconfig-paths](https://github.com/aleclarson/vite-tsconfig-paths) — Support for TypeScript's path mapping in Vite · 메모:   ⭐ 1569
+- [lotus-data / lotus](https://github.com/lotus-data/lotus) — AI-Powered Data Processing: Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code · 메모:   ⭐ 1476
+- [fastplotlib / fastplotlib](https://github.com/fastplotlib/fastplotlib) — Next-gen fast plotting library running on WGPU using the pygfx rendering engine · 메모:   ⭐ 1413
+- [vercel / ai-elements](https://github.com/vercel/ai-elements) — AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster. · 메모:   ⭐ 1230
 - [rasbt / watermark](https://github.com/rasbt/watermark) — An IPython magic extension for printing date and time stamps, version numbers, and hardware information · 메모:   ⭐ 937
 - [zce / velite](https://github.com/zce/velite) — Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema. · 메모:   ⭐ 684
 - [schoero / eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) — ESLint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. · 메모:   ⭐ 584
